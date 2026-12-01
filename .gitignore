@@ -1,0 +1,25 @@
+# 환경 변수 및 민감 정보 (키, 비밀번호 등)
+.env
+.env.*
+!.env.example
+
+# 인증서 및 개인 키
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+id_rsa
+id_ed25519
+
+# 비밀번호 / 시크릿 설정 파일
+secrets.*
+*secret*.json
+*credentials*.json
+*.keystore
+*.jks
+
+# OS 생성 파일
+.DS_Store
+Thumbs.db
+desktop.ini
